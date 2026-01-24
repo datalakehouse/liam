@@ -30,7 +30,7 @@ jobs:
       - uses: ./.github/actions/pnpm-setup
 
       - name: Start Supabase
-        run: pnpm --filter @dlh/erd-viewer-db supabase:start
+        run: pnpm --filter @liam-hq/db supabase:start
 
       - name: Setup environment
         run: cp .env.template .env
@@ -71,7 +71,7 @@ jobs:
           echo "" >> execution_log.md
           
           set -o pipefail
-          pnpm --filter @dlh/erd-viewer-agent execute-deep-modeling 2>&1 | tee -a execution_log.md
+          pnpm --filter @liam-hq/agent execute-deep-modeling 2>&1 | tee -a execution_log.md
           exit_code=${PIPESTATUS[0]}
           
           end_time=$(date +%s)
