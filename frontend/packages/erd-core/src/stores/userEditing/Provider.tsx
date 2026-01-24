@@ -47,7 +47,7 @@ type Props = PropsWithChildren & UserEditingProviderValue
 export const UserEditingProvider: FC<Props> = ({
   children,
   showDiff: initialShowDiff = false,
-  defaultShowMode = 'TABLE_NAME',
+  defaultShowMode = 'KEY_ONLY',
 }) => {
   const [activeTableName, _setActiveTableName] = useQueryState(
     'active',
