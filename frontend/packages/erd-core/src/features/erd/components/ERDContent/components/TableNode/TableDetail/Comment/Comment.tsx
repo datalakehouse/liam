@@ -1,5 +1,5 @@
-import type { Table } from '@liam-hq/schema'
-import { DrawerDescription } from '@liam-hq/ui'
+import type { Table } from '@dlh/erd-viewer-schema'
+import { DrawerDescription } from '@dlh/erd-viewer-ui'
 import clsx from 'clsx'
 import { type FC, useMemo } from 'react'
 import {

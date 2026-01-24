@@ -31,7 +31,7 @@ jobs:
 
       - uses: ./.github/actions/pnpm-setup
       - name: Run Splinter Lint
-        run: pnpm -F @liam-hq/db db:lint
+        run: pnpm -F @dlh/erd-viewer-db db:lint
         env:
           DATABASE_URL: postgresql://postgres:postgres@localhost:54322/postgres
           SPLINTER_DEBUG: 1

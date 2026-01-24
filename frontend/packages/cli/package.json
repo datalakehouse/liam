@@ -1,5 +1,5 @@
 {
-  "name": "@liam-hq/cli",
+  "name": "@dlh/erd-viewer-cli",
   "description": "Command-line tool designed to generate a web application that displays ER diagrams. See https://liambx.com/docs/cli",
   "keywords": [
     "data-visualization",
@@ -24,8 +24,8 @@
     "liam": "./dist-cli/bin/cli.js"
   },
   "dependencies": {
-    "@liam-hq/erd-core": "workspace:*",
-    "@liam-hq/schema": "workspace:*",
+    "@dlh/erd-viewer-core": "workspace:*",
+    "@dlh/erd-viewer-schema": "workspace:*",
     "@prisma/internals": "6.8.2",
     "@swc/core": "1.12.11",
     "commander": "13.1.0",
@@ -39,21 +39,21 @@
     "valibot": "1.1.0",
     "yoctocolors": "2.1.2"
   },
-    "devDependencies": {
-      "@biomejs/biome": "2.2.6",
-      "@liam-hq/configs": "workspace:*",
-      "@types/node": "22.18.11",
-      "@types/react": "19.2.2",
-      "@types/react-dom": "19.2.2",
-      "@vitejs/plugin-react": "4.6.0",
-      "eslint": "9.38.0",
-      "tsup": "8.4.0",
-      "typed-css-modules": "0.9.1",
-      "typescript": "5.9.3",
-      "vite": "6.4.1",
-      "vite-tsconfig-paths": "5.1.4",
-      "vitest": "3.2.4"
-    },
+  "devDependencies": {
+    "@biomejs/biome": "2.2.6",
+    "@dlh/erd-viewer-configs": "workspace:*",
+    "@types/node": "22.18.11",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "@vitejs/plugin-react": "4.6.0",
+    "eslint": "9.38.0",
+    "tsup": "8.4.0",
+    "typed-css-modules": "0.9.1",
+    "typescript": "5.9.3",
+    "vite": "6.4.1",
+    "vite-tsconfig-paths": "5.1.4",
+    "vitest": "3.2.4"
+  },
   "scripts": {
     "build": "concurrently \"pnpm:build:*\"",
     "build:cli": "tsup && pnpm run cp:prism",

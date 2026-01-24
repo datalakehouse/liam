@@ -1,4 +1,4 @@
-import type { Cardinality } from '@liam-hq/schema'
+import type { Cardinality } from '@dlh/erd-viewer-schema'
 import type { Edge } from '@xyflow/react'
 
 type Data = {

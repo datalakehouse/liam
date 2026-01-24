@@ -18,7 +18,7 @@ corepack prepare
 pnpm install
 
 echo "🗄️  Starting Supabase database..."
-pnpm --filter @liam-hq/db supabase:start
+pnpm --filter @dlh/erd-viewer-db supabase:start
 
 echo "🔑 Configuring Supabase keys..."
 ./scripts/extract-supabase-anon-key.sh

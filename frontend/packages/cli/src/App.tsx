@@ -5,8 +5,8 @@ import {
   getCookieJson,
   VersionProvider,
   versionSchema,
-} from '@liam-hq/erd-core'
-import { type Schema, schemaSchema } from '@liam-hq/schema'
+} from '@dlh/erd-viewer-core'
+import { type Schema, schemaSchema } from '@dlh/erd-viewer-schema'
 import { ResultAsync } from 'neverthrow'
 import { useEffect, useState } from 'react'
 import * as v from 'valibot'

@@ -40,7 +40,7 @@ export {
   migrationOperationsSchema,
 } from './migrationOperation/index.js'
 // Note: parse and setPrismWasmUrl are server-only functions that use Node.js modules.
-// Import them from '@liam-hq/schema/parser' instead for server-side usage.
+// Import them from '@dlh/erd-viewer-schema/parser' instead for server-side usage.
 // The exports below are imported directly from their source files to avoid pulling in
 // the parser module which contains dynamic imports to Node.js-only dependencies.
 export { ProcessError } from './parser/errors.js'

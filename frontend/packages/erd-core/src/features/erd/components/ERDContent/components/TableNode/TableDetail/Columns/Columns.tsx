@@ -1,5 +1,5 @@
-import type { Table } from '@liam-hq/schema'
-import { Rows3 as Rows3Icon } from '@liam-hq/ui'
+import type { Table } from '@dlh/erd-viewer-schema'
+import { Rows3 as Rows3Icon } from '@dlh/erd-viewer-ui'
 import type { FC } from 'react'
 import { getTableColumnElementId } from '../../../../../../utils/url/getTableColumnElementId'
 import { CollapsibleHeader } from '../CollapsibleHeader'

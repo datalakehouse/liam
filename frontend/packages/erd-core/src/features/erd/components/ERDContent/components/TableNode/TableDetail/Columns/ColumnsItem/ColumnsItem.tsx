@@ -1,5 +1,5 @@
-import type { Column, Constraints } from '@liam-hq/schema'
-import { GridTableRoot } from '@liam-hq/ui'
+import type { Column, Constraints } from '@dlh/erd-viewer-schema'
+import { GridTableRoot } from '@dlh/erd-viewer-ui'
 import { type FC, useMemo } from 'react'
 import {
   useSchemaOrThrow,

@@ -30,7 +30,7 @@ jobs:
       - uses: ./.github/actions/pnpm-setup
 
       - name: Start Supabase
-        run: pnpm --filter @liam-hq/db supabase:start
+        run: pnpm --filter @dlh/erd-viewer-db supabase:start
 
       - name: Setup environment
         run: cp .env.template .env
@@ -44,7 +44,7 @@ jobs:
           ./scripts/extract-supabase-service-key.sh
 
       - name: Build schema package
-        run: pnpm build --filter @liam-hq/schema
+        run: pnpm build --filter @dlh/erd-viewer-schema
 
       - name: Execute deep modeling process
         id: deep-modeling
@@ -71,7 +71,7 @@ jobs:
           echo "" >> execution_log.md
           
           set -o pipefail
-          pnpm --filter @liam-hq/agent execute-deep-modeling 2>&1 | tee -a execution_log.md
+          pnpm --filter @dlh/erd-viewer-agent execute-deep-modeling 2>&1 | tee -a execution_log.md
           exit_code=${PIPESTATUS[0]}
           
           end_time=$(date +%s)

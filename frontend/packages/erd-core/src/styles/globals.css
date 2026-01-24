@@ -1,4 +1,4 @@
-@import url('@liam-hq/ui/src/styles/globals.css');
+@import url('@dlh/erd-viewer-ui/src/styles/globals.css');
 @import './variables.css';
 
 /* https://github.com/radix-ui/primitives/issues/2908 */

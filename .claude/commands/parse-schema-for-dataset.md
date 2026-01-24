@@ -11,7 +11,7 @@ Parse the specified schema file (SQL, Prisma, Drizzle, etc.) to JSON format and 
 ### Process
 
 1. Identify the input schema file format (postgres, prisma, drizzle, tbls, schemarb)
-2. Use the @liam-hq/schema parser to convert to JSON
+2. Use the @dlh/erd-viewer-schema parser to convert to JSON
 3. Save the output to an appropriately named case file in the benchmark reference directory
 4. Verify the generated JSON structure matches the expected format
 

@@ -1,4 +1,4 @@
-import { DrawerContent, DrawerPortal, DrawerRoot } from '@liam-hq/ui'
+import { DrawerContent, DrawerPortal, DrawerRoot } from '@dlh/erd-viewer-ui'
 import { err, ok, type Result } from 'neverthrow'
 import {
   createContext,

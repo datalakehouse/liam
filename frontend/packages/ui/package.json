@@ -1,5 +1,5 @@
 {
-  "name": "@liam-hq/ui",
+  "name": "@dlh/erd-viewer-ui",
   "repository": {
     "type": "git",
     "url": "https://github.com/liam-hq/liam.git"
@@ -39,7 +39,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.2.6",
-    "@liam-hq/configs": "workspace:*",
+    "@dlh/erd-viewer-configs": "workspace:*",
     "@storybook/nextjs": "9.1.15",
     "@testing-library/jest-dom": "6.9.1",
     "@testing-library/react": "16.3.0",

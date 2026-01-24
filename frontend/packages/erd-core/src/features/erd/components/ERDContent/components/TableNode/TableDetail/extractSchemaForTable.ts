@@ -1,5 +1,5 @@
-import type { Schema, Table, Tables } from '@liam-hq/schema'
-import { constraintsToRelationships } from '@liam-hq/schema'
+import type { Schema, Table, Tables } from '@dlh/erd-viewer-schema'
+import { constraintsToRelationships } from '@dlh/erd-viewer-schema'
 
 export const extractSchemaForTable = (table: Table, schema: Schema): Schema => {
   const relationships = constraintsToRelationships(schema.tables)

@@ -1,4 +1,4 @@
-# @liam-hq/cli
+# @dlh/erd-viewer-cli
 
 ## 0.7.24
 
@@ -171,10 +171,10 @@
 
 ### Patch Changes
 
-- [#2897](https://github.com/liam-hq/liam/pull/2897) - - 💥 Rename package from @liam-hq/db-structure to @liam-hq/schema / Thanks [@devin-ai-integration](https://github.com/apps/devin-ai-integration)!
+- [#2897](https://github.com/liam-hq/liam/pull/2897) - - 💥 Rename package from @dlh/erd-viewer-db-structure to @dlh/erd-viewer-schema / Thanks [@devin-ai-integration](https://github.com/apps/devin-ai-integration)!
   - Package name changed for better clarity and consistency
   - Directory structure updated from `frontend/packages/db-structure/` to `frontend/packages/schema/`
-  - All import statements updated from `@liam-hq/db-structure` to `@liam-hq/schema`
+  - All import statements updated from `@dlh/erd-viewer-db-structure` to `@dlh/erd-viewer-schema`
 
 ## 0.7.0
 

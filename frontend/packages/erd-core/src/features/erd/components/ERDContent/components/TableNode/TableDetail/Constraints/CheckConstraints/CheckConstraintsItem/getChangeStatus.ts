@@ -4,7 +4,7 @@ import {
   getConstraintRelatedChangeStatus,
   getTableRelatedChangeStatus,
   type MigrationOperation,
-} from '@liam-hq/schema'
+} from '@dlh/erd-viewer-schema'
 
 type Params = {
   tableId: string

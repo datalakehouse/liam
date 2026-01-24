@@ -1,4 +1,4 @@
-import { GridTableItem, GridTableRow, KeyRound } from '@liam-hq/ui'
+import { GridTableItem, GridTableRow, KeyRound } from '@dlh/erd-viewer-ui'
 import { type FC, useMemo } from 'react'
 import {
   useSchemaOrThrow,
