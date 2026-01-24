@@ -1,4 +1,4 @@
-# @liam-hq/cli
+# @dlh/erd-viewer-cli
 
 Command-line tool designed to generate a web application that displays ER diagrams.
 

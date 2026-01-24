@@ -1,4 +1,7 @@
-import { postgresqlSchemaDeparser, yamlSchemaDeparser } from '@liam-hq/schema'
+import {
+  postgresqlSchemaDeparser,
+  yamlSchemaDeparser,
+} from '@dlh/erd-viewer-schema'
 import {
   Button,
   ChevronDown,
@@ -9,7 +12,7 @@ import {
   DropdownMenuRoot,
   DropdownMenuTrigger,
   useToast,
-} from '@liam-hq/ui'
+} from '@dlh/erd-viewer-ui'
 import type { FC } from 'react'
 import { useSchemaOrThrow } from '../../../../../../stores'
 import { fromPromise } from '../../../../../../utils/neverthrow'

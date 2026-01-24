@@ -5,7 +5,7 @@ import {
   TooltipProvider,
   TooltipRoot,
   TooltipTrigger,
-} from '@liam-hq/ui'
+} from '@dlh/erd-viewer-ui'
 import type { FC } from 'react'
 import styles from './ReleaseNoteButton.module.css'
 

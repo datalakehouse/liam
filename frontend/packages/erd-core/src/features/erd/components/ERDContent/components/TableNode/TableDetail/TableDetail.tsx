@@ -1,4 +1,4 @@
-import type { Table } from '@liam-hq/schema'
+import type { Table } from '@dlh/erd-viewer-schema'
 import { type FC, useCallback, useEffect, useRef } from 'react'
 import { useVersionOrThrow } from '../../../../../../../providers'
 import {

@@ -73,10 +73,10 @@ To set up a development environment, please follow these steps:
 
    | package            | url                   |
    | ------------------ | --------------------- |
-   | @liam-hq/app       | http://localhost:3001 |
-   | @liam-hq/cli       | http://localhost:5173 |
-   | @liam-hq/docs      | http://localhost:3002 |
-   | @liam-hq/storybook | http://localhost:6006 |
+   | @dlh/erd-viewer-app       | http://localhost:3001 |
+   | @dlh/erd-viewer-cli       | http://localhost:5173 |
+   | @dlh/erd-viewer-docs      | http://localhost:3002 |
+   | @dlh/erd-viewer-storybook | http://localhost:6006 |
 
    **Test login credentials:**
    - Login path: http://localhost:3001/app/login
@@ -96,14 +96,14 @@ If you see errors like `[@octokit/auth-app] appId option is required`, this is e
 
 **Login Page Redirects**
 If `/app/login` redirects unexpectedly:
-1. Ensure Supabase is running: `pnpm --filter @liam-hq/db supabase:status`
+1. Ensure Supabase is running: `pnpm --filter @dlh/erd-viewer-db supabase:status`
 2. Check that Supabase keys are configured in `.env`
 3. Restart the development server: `pnpm dev`
 
 **Database Connection Issues**
 If you encounter database connection problems:
-1. Stop Supabase: `pnpm --filter @liam-hq/db supabase:stop`
-2. Start Supabase: `pnpm --filter @liam-hq/db supabase:start`
+1. Stop Supabase: `pnpm --filter @dlh/erd-viewer-db supabase:stop`
+2. Start Supabase: `pnpm --filter @dlh/erd-viewer-db supabase:start`
 3. Re-run key extraction scripts:
    ```sh
    ./scripts/extract-supabase-anon-key.sh

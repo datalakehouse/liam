@@ -11,10 +11,11 @@ import {
   TooltipProvider,
   TooltipRoot,
   TooltipTrigger,
-} from '@liam-hq/ui'
+} from '@dlh/erd-viewer-ui'
 import type { Ref } from 'react'
 import type { HelpMenuItem } from '../types'
 import styles from './HelpButton.module.css'
+
 // import { ReleaseVersion } from './ReleaseVersion'
 
 type Props = {

@@ -1,11 +1,11 @@
-import type { CheckConstraint } from '@liam-hq/schema'
+import type { CheckConstraint } from '@dlh/erd-viewer-schema'
 import {
   GridTableDd,
   GridTableDt,
   GridTableHeader,
   GridTableItem,
   GridTableRoot,
-} from '@liam-hq/ui'
+} from '@dlh/erd-viewer-ui'
 import { type FC, useMemo } from 'react'
 import {
   useSchemaOrThrow,

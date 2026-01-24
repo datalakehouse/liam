@@ -11,10 +11,10 @@ Determine which packages are affected by your changes.
 All of the following conditions must be met:
 
 1. **Target packages** (not in ignore list):
-   - `@liam-hq/cli`
-   - `@liam-hq/erd-core`
-   - `@liam-hq/schema`
-   - `@liam-hq/ui`
+   - `@dlh/erd-viewer-cli`
+   - `@dlh/erd-viewer-core`
+   - `@dlh/erd-viewer-schema`
+   - `@dlh/erd-viewer-ui`
 
 2. **User-facing changes**:
    - New features
@@ -27,10 +27,10 @@ All of the following conditions must be met:
 
 - **Ignored packages**:
   ```
-  @liam-hq/agent, @liam-hq/app, @liam-hq/docs,
-  @liam-hq/figma-to-css-variables, @liam-hq/db,
-  @liam-hq/storybook, @liam-hq/github,
-  @liam-hq/schema-bench
+  @dlh/erd-viewer-agent, @dlh/erd-viewer-app, @dlh/erd-viewer-docs,
+  @dlh/erd-viewer-figma-to-css-variables, @dlh/erd-viewer-db,
+  @dlh/erd-viewer-storybook, @dlh/erd-viewer-github,
+  @dlh/erd-viewer-schema-bench
   ```
 
 - **Non-user-facing changes**:
@@ -60,7 +60,7 @@ While breaking changes are technically allowed in 0.x under SemVer, we treat the
 
 ```markdown
 ---
-"@liam-hq/package-name": version-type(minor|patch)
+"@dlh/erd-viewer-package-name": version-type(minor|patch)
 ---
 
 - [emoji] Brief description
@@ -73,7 +73,7 @@ While breaking changes are technically allowed in 0.x under SemVer, we treat the
 ### New Feature (minor)
 ```markdown
 ---
-"@liam-hq/schema": minor
+"@dlh/erd-viewer-schema": minor
 ---
 
 - ✨ Add support for Rails inline index syntax in schema.rb parser
@@ -86,7 +86,7 @@ While breaking changes are technically allowed in 0.x under SemVer, we treat the
 ### Bug Fix (patch)
 ```markdown
 ---
-"@liam-hq/erd-core": patch
+"@dlh/erd-viewer-core": patch
 ---
 
 - 🐛 Fix table position not persisting after page reload

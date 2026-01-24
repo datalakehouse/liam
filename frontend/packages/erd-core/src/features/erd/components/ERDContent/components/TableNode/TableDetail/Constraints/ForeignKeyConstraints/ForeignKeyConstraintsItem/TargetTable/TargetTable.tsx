@@ -1,5 +1,10 @@
-import type { ForeignKeyConstraint } from '@liam-hq/schema'
-import { GridTableDd, GridTableDt, GridTableItem, Table2 } from '@liam-hq/ui'
+import type { ForeignKeyConstraint } from '@dlh/erd-viewer-schema'
+import {
+  GridTableDd,
+  GridTableDt,
+  GridTableItem,
+  Table2,
+} from '@dlh/erd-viewer-ui'
 import { type FC, useMemo } from 'react'
 import {
   useSchemaOrThrow,

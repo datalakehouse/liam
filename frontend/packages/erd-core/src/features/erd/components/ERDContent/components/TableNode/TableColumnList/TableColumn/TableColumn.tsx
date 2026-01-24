@@ -3,8 +3,13 @@ import {
   type Column,
   isPrimaryKey,
   type Table,
-} from '@liam-hq/schema'
-import { DiamondFillIcon, DiamondIcon, KeyRound, Link } from '@liam-hq/ui'
+} from '@dlh/erd-viewer-schema'
+import {
+  DiamondFillIcon,
+  DiamondIcon,
+  KeyRound,
+  Link,
+} from '@dlh/erd-viewer-ui'
 import { Handle, Position } from '@xyflow/react'
 import clsx from 'clsx'
 import { type FC, useCallback, useMemo } from 'react'

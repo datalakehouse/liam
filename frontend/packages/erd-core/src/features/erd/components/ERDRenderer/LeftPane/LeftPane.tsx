@@ -13,7 +13,7 @@ import {
   SidebarGroupLabel,
   SidebarMenu,
   SidebarMenuItem,
-} from '@liam-hq/ui'
+} from '@dlh/erd-viewer-ui'
 import { useNodes } from '@xyflow/react'
 import { useCallback, useMemo } from 'react'
 import { useVersionOrThrow } from '../../../../../providers'

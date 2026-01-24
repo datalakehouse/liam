@@ -33,12 +33,12 @@ const formatMap: Record<string, string> = {
  */
 const displayWelcomeMessage = () => {
   console.info(`
-👾  Welcome to the @liam-hq/cli setup process! 👾
+👾  Welcome to the @dlh/erd-viewer-cli setup process! 👾
 
 This \`init\` subcommand will guide you interactively through the setup.
 
 ${yocto.greenBright('🌟 This init command is a work in progress! 🌟')}
-We're continuously improving it. Don't forget to run \`npx @liam-hq/cli init\` after updates for the latest features.
+We're continuously improving it. Don't forget to run \`npx @dlh/erd-viewer-cli init\` after updates for the latest features.
 
 💡 Have feedback? Share it with us!
 Visit ${yocto.blueBright(DiscussionUrl)} to submit ideas or report issues.
@@ -221,7 +221,7 @@ const displayNextSteps = (
     stepNum++
     console.info(
       yocto.blueBright(
-        '   $ npx @liam-hq/cli erd build --input schema.json --format tbls',
+        '   $ npx @dlh/erd-viewer-cli erd build --input schema.json --format tbls',
       ),
     )
   } else if (inputFilePath) {
@@ -231,7 +231,7 @@ const displayNextSteps = (
     stepNum++
     console.info(
       yocto.blueBright(
-        `   $ npx @liam-hq/cli erd build --input ${inputFilePath} --format ${selectedFormat}`,
+        `   $ npx @dlh/erd-viewer-cli erd build --input ${inputFilePath} --format ${selectedFormat}`,
       ),
     )
   } else {
@@ -242,7 +242,7 @@ const displayNextSteps = (
     stepNum++
     console.info(
       yocto.blueBright(
-        '   $ npx @liam-hq/cli erd build --input <schema.sql> --format postgres',
+        '   $ npx @dlh/erd-viewer-cli erd build --input <schema.sql> --format postgres',
       ),
     )
   }
@@ -296,7 +296,7 @@ jobs:
       - uses: actions/checkout@v4
 ${setupSteps}
       - name: Generate ER Diagrams
-        run: npx @liam-hq/cli erd build --input ${effectivePath} --format ${selectedFormat}
+        run: npx @dlh/erd-viewer-cli erd build --input ${effectivePath} --format ${selectedFormat}
 
     # - Next step: Deploy ERD \`./dist\` to your preferred hosting service for easy sharing and access.
 `

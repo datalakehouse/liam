@@ -27,7 +27,7 @@ Execute schema benchmark comparison between LiamDB and OpenAI models.
 First, I'll clean up any existing workspace and set up a fresh benchmark environment with multiple datasets:
 
 ```bash
-rm -rf benchmark-workspace && pnpm --filter @liam-hq/schema-bench setupWorkspace
+rm -rf benchmark-workspace && pnpm --filter @dlh/erd-viewer-schema-bench setupWorkspace
 ```
 
 This will set up four benchmark datasets:
@@ -46,24 +46,24 @@ Next, I'll execute the specified model with dataset selection:
 {{#if (eq (lower model) "liamdb")}}
 ```bash
 # Run LiamDB on all datasets in the workspace
-pnpm --filter @liam-hq/schema-bench executeLiamDB -all
+pnpm --filter @dlh/erd-viewer-schema-bench executeLiamDB -all
 
 # Run LiamDB on a specific dataset
-pnpm --filter @liam-hq/schema-bench executeLiamDB -entity-extraction
+pnpm --filter @dlh/erd-viewer-schema-bench executeLiamDB -entity-extraction
 
 # Run LiamDB on the ambiguous-recall dataset only
-pnpm --filter @liam-hq/schema-bench executeLiamDB -ambiguous-recall
+pnpm --filter @dlh/erd-viewer-schema-bench executeLiamDB -ambiguous-recall
 
 # Run LiamDB on the logical-deletion dataset only
-pnpm --filter @liam-hq/schema-bench executeLiamDB -logical-deletion
+pnpm --filter @dlh/erd-viewer-schema-bench executeLiamDB -logical-deletion
 
 # Run LiamDB on multiple datasets
-pnpm --filter @liam-hq/schema-bench executeLiamDB -default -entity-extraction -ambiguous-recall -logical-deletion
+pnpm --filter @dlh/erd-viewer-schema-bench executeLiamDB -default -entity-extraction -ambiguous-recall -logical-deletion
 ```
 {{else if (eq (lower model) "openai")}}
 ```bash
 # OpenAI currently targets the default dataset
-pnpm --filter @liam-hq/schema-bench executeOpenai
+pnpm --filter @dlh/erd-viewer-schema-bench executeOpenai
 ```
 {{else}}
 **Error**: Invalid model specified. Please use 'LiamDB' or 'OpenAI'.
@@ -72,7 +72,7 @@ pnpm --filter @liam-hq/schema-bench executeOpenai
 If execution succeeds, I'll run the evaluation on all datasets:
 
 ```bash
-pnpm --filter @liam-hq/schema-bench evaluateSchemaMulti
+pnpm --filter @dlh/erd-viewer-schema-bench evaluateSchemaMulti
 ```
 
 The evaluation will display comprehensive metrics for each dataset:

@@ -1,4 +1,4 @@
-import { Button } from '@liam-hq/ui'
+import { Button } from '@dlh/erd-viewer-ui'
 import { DialogClose } from '@radix-ui/react-dialog'
 import { Command, defaultFilter as cmdkBaseFilter } from 'cmdk'
 import { type FC, useMemo, useState } from 'react'

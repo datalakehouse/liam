@@ -5,7 +5,7 @@ import {
   parse,
   type SupportedFormat,
   supportedFormatSchema,
-} from '@liam-hq/schema/parser'
+} from '@dlh/erd-viewer-schema/parser'
 import * as v from 'valibot'
 import {
   ArgumentError,

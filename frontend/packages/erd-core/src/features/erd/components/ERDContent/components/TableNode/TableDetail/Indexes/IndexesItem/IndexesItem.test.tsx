@@ -1,4 +1,4 @@
-import { anIndex } from '@liam-hq/schema'
+import { anIndex } from '@dlh/erd-viewer-schema'
 import { render, screen } from '@testing-library/react'
 import { NuqsTestingAdapter } from 'nuqs/adapters/testing'
 import type { FC, PropsWithChildren } from 'react'

@@ -15,13 +15,13 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ```bash
 # Run only the main web app (port 3001)
-pnpm --filter @liam-hq/app dev
+pnpm --filter @dlh/erd-viewer-app dev
 
 # Format code
-pnpm --filter @liam-hq/agent fmt
+pnpm --filter @dlh/erd-viewer-agent fmt
 
 # Test
-pnpm --filter @liam-hq/agent test
+pnpm --filter @dlh/erd-viewer-agent test
 ```
 
 ## Architecture
@@ -29,19 +29,19 @@ pnpm --filter @liam-hq/agent test
 ### Monorepo Structure
 
 #### Applications
-- **frontend/apps/app** - Main Next.js web application (`@liam-hq/app`)
-- **frontend/apps/docs** - Documentation site (`@liam-hq/docs`)
+- **frontend/apps/app** - Main Next.js web application (`@dlh/erd-viewer-app`)
+- **frontend/apps/docs** - Documentation site (`@dlh/erd-viewer-docs`)
 
 #### Public Packages
-- **frontend/packages/cli** - Command-line tool (`@liam-hq/cli`)
-- **frontend/packages/erd-core** - Core ERD visualization (`@liam-hq/erd-core`)
-- **frontend/packages/schema** - Database schema parser (`@liam-hq/schema`)
-- **frontend/packages/ui** - UI component library (`@liam-hq/ui`)
+- **frontend/packages/cli** - Command-line tool (`@dlh/erd-viewer-cli`)
+- **frontend/packages/erd-core** - Core ERD visualization (`@dlh/erd-viewer-core`)
+- **frontend/packages/schema** - Database schema parser (`@dlh/erd-viewer-schema`)
+- **frontend/packages/ui** - UI component library (`@dlh/erd-viewer-ui`)
 
 #### Internal Packages
-- **frontend/internal-packages/agent** - AI agent system using LangGraph (`@liam-hq/agent`)
-- **frontend/internal-packages/db** - Database utilities (`@liam-hq/db`)
-- **frontend/internal-packages/mcp-server** - MCP server implementation (`@liam-hq/mcp-server`)
+- **frontend/internal-packages/agent** - AI agent system using LangGraph (`@dlh/erd-viewer-agent`)
+- **frontend/internal-packages/db** - Database utilities (`@dlh/erd-viewer-db`)
+- **frontend/internal-packages/mcp-server** - MCP server implementation (`@dlh/erd-viewer-mcp-server`)
 
 
 ### Key Technologies
@@ -89,8 +89,8 @@ function saveUser(data: UserData, userId: string) {
 - Use named exports only (no default exports)
 - Event handlers should be prefixed with "handle" (e.g., `handleClick`)
 - Use CSS Modules for all styling
-- Import UI components from `@liam-hq/ui` when available
-- Import icons from `@liam-hq/ui`
+- Import UI components from `@dlh/erd-viewer-ui` when available
+- Import icons from `@dlh/erd-viewer-ui`
 
 ### File Organization
 
@@ -107,7 +107,7 @@ function saveUser(data: UserData, userId: string) {
 
 ### CSS
 
-- Use CSS Variables from `@liam-hq/ui` package
+- Use CSS Variables from `@dlh/erd-viewer-ui` package
 - Generate CSS type definitions with `pnpm gen:css`
 - Use CSS variables according to their intended purpose. Spacing variables should be used exclusively for margins and padding, while height and width specifications should use appropriate units (rem, px, etc.)
 
