@@ -75,12 +75,30 @@ export const TableDetailDrawerRoot: FC<PropsWithChildren> = ({ children }) => {
       }
     }
 
+    // Also stop propagation on click events to prevent ReactFlow from
+    // triggering fitView when clicking outside the drawer to close it
+    const handleClickOutsideClick = (event: MouseEvent) => {
+      if (!(event.target instanceof Element)) {
+        return
+      }
+
+      if (
+        drawerRef.current &&
+        !drawerRef.current.contains(event.target) &&
+        open
+      ) {
+        event.stopPropagation()
+      }
+    }
+
     if (open) {
       document.addEventListener('mousedown', handleClickOutside, true)
+      document.addEventListener('click', handleClickOutsideClick, true)
     }
 
     return () => {
       document.removeEventListener('mousedown', handleClickOutside, true)
+      document.removeEventListener('click', handleClickOutsideClick, true)
     }
   }, [open, handleClose])
 
