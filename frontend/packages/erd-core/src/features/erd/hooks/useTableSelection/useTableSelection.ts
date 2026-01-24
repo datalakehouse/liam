@@ -7,6 +7,7 @@ import { highlightNodesAndEdges } from '../../utils'
 type SelectTableParams = {
   tableId: string
   displayArea: DisplayArea
+  skipFitView?: boolean
 }
 
 export const useTableSelection = () => {
@@ -16,7 +17,11 @@ export const useTableSelection = () => {
     useCustomReactflow()
 
   const selectTable = useCallback(
-    async ({ tableId, displayArea }: SelectTableParams) => {
+    async ({
+      tableId,
+      displayArea,
+      skipFitView = false,
+    }: SelectTableParams) => {
       setActiveTableName(tableId)
 
       const { nodes, edges } = highlightNodesAndEdges(getNodes(), getEdges(), {
@@ -26,7 +31,7 @@ export const useTableSelection = () => {
       setNodes(nodes)
       setEdges(edges)
 
-      if (displayArea === 'main') {
+      if (displayArea === 'main' && !skipFitView) {
         await fitView({
           maxZoom: 1,
           duration: 300,
