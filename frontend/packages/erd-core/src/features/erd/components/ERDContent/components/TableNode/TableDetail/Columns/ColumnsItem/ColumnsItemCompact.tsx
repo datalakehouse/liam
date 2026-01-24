@@ -1,5 +1,5 @@
-import type { Column, Constraints } from '@liam-hq/schema'
-import { DiamondFillIcon, KeyRound } from '@liam-hq/ui'
+import type { Column, Constraints } from '@dlh/erd-viewer-schema'
+import { DiamondFillIcon, KeyRound } from '@dlh/erd-viewer-ui'
 import clsx from 'clsx'
 import { type FC, useMemo } from 'react'
 import {

@@ -1,5 +1,5 @@
 {
-  "name": "@liam-hq/schema",
+  "name": "@dlh/erd-viewer-schema",
   "repository": {
     "type": "git",
     "url": "https://github.com/liam-hq/liam.git"
@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.2.6",
-    "@liam-hq/configs": "workspace:*",
+    "@dlh/erd-viewer-configs": "workspace:*",
     "@pgsql/types": "15.1.1",
     "@types/node": "22.18.11",
     "eslint": "9.38.0",

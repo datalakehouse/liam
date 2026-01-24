@@ -1,4 +1,4 @@
-import type { Cardinality, Table } from '@liam-hq/schema'
+import type { Cardinality, Table } from '@dlh/erd-viewer-schema'
 import type { Node } from '@xyflow/react'
 import type { ShowMode } from '../../schemas/showMode/types'
 

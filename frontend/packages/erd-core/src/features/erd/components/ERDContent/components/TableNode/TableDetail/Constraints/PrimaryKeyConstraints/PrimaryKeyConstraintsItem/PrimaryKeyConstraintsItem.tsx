@@ -1,11 +1,11 @@
-import type { PrimaryKeyConstraint } from '@liam-hq/schema'
+import type { PrimaryKeyConstraint } from '@dlh/erd-viewer-schema'
 import {
   GridTableDd,
   GridTableDt,
   GridTableHeader,
   GridTableItem,
   GridTableRoot,
-} from '@liam-hq/ui'
+} from '@dlh/erd-viewer-ui'
 import { type FC, useMemo } from 'react'
 import {
   useSchemaOrThrow,

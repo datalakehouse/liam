@@ -1,8 +1,8 @@
 ---
-"@liam-hq/erd-core": patch
-"@liam-hq/schema": patch
-"@liam-hq/ui": patch
-"@liam-hq/cli": patch
+"@dlh/erd-viewer-core": patch
+"@dlh/erd-viewer-schema": patch
+"@dlh/erd-viewer-ui": patch
+"@dlh/erd-viewer-cli": patch
 ---
 
 Remove workspace dependency on @liam-hq/neverthrow by inlining helper functions

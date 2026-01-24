@@ -1,5 +1,5 @@
-import { aSchema, aTable } from '@liam-hq/schema'
-import { ToastProvider } from '@liam-hq/ui'
+import { aSchema, aTable } from '@dlh/erd-viewer-schema'
+import { ToastProvider } from '@dlh/erd-viewer-ui'
 import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import type { FC, PropsWithChildren } from 'react'

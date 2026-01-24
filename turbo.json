@@ -2,8 +2,8 @@
   "$schema": "https://turbo.build/schema.json",
   "concurrency": "15",
   "tasks": {
-    "@liam-hq/storybook#build": {
-      "dependsOn": ["^build", "@liam-hq/schema#build"],
+    "@dlh/erd-viewer-storybook#build": {
+      "dependsOn": ["^build", "@dlh/erd-viewer-schema#build"],
       "outputs": ["storybook-static"],
       "inputs": [
         "$TURBO_DEFAULT$",
@@ -22,7 +22,7 @@
       ],
       "outputLogs": "errors-only"
     },
-    "@liam-hq/docs#build": {
+    "@dlh/erd-viewer-docs#build": {
       "dependsOn": ["^build"],
       "outputs": [".next"]
     },
@@ -30,12 +30,12 @@
       "cache": false,
       "persistent": true
     },
-    "@liam-hq/cli#dev": {
+    "@dlh/erd-viewer-cli#dev": {
       "dependsOn": ["build"],
       "cache": false,
       "persistent": true
     },
-    "@liam-hq/app#dev": {
+    "@dlh/erd-viewer-app#dev": {
       "dependsOn": ["^build"],
       "cache": false,
       "persistent": true
@@ -44,7 +44,7 @@
       "dependsOn": ["^gen"],
       "outputLogs": "errors-only"
     },
-    "@liam-hq/schema#gen": {
+    "@dlh/erd-viewer-schema#gen": {
       "dependsOn": ["^gen"],
       "outputs": ["src/parser/tbls/schema.generated.ts"],
       "outputLogs": "errors-only"

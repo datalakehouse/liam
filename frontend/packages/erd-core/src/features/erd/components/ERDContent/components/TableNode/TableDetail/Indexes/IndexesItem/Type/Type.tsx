@@ -1,5 +1,5 @@
-import type { Index } from '@liam-hq/schema'
-import { GridTableDd, GridTableDt, GridTableItem } from '@liam-hq/ui'
+import type { Index } from '@dlh/erd-viewer-schema'
+import { GridTableDd, GridTableDt, GridTableItem } from '@dlh/erd-viewer-ui'
 import clsx from 'clsx'
 import { type FC, useMemo } from 'react'
 import {

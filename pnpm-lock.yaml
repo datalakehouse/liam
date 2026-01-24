@@ -100,10 +100,10 @@ importers:
 
   frontend/packages/cli:
     dependencies:
-      '@liam-hq/erd-core':
+      '@dlh/erd-viewer-core':
         specifier: workspace:*
         version: link:../erd-core
-      '@liam-hq/schema':
+      '@dlh/erd-viewer-schema':
         specifier: workspace:*
         version: link:../schema
       '@prisma/internals':
@@ -146,7 +146,7 @@ importers:
       '@biomejs/biome':
         specifier: 2.2.6
         version: 2.2.6
-      '@liam-hq/configs':
+      '@dlh/erd-viewer-configs':
         specifier: workspace:*
         version: link:../../internal-packages/configs
       '@types/node':
@@ -185,7 +185,7 @@ importers:
 
   frontend/packages/erd-core:
     dependencies:
-      '@liam-hq/ui':
+      '@dlh/erd-viewer-ui':
         specifier: workspace:*
         version: link:../ui
       '@radix-ui/react-dialog':
@@ -228,10 +228,10 @@ importers:
       '@biomejs/biome':
         specifier: 2.2.6
         version: 2.2.6
-      '@liam-hq/configs':
+      '@dlh/erd-viewer-configs':
         specifier: workspace:*
         version: link:../../internal-packages/configs
-      '@liam-hq/schema':
+      '@dlh/erd-viewer-schema':
         specifier: workspace:*
         version: link:../schema
       '@storybook/nextjs':
@@ -307,7 +307,7 @@ importers:
       '@biomejs/biome':
         specifier: 2.2.6
         version: 2.2.6
-      '@liam-hq/configs':
+      '@dlh/erd-viewer-configs':
         specifier: workspace:*
         version: link:../../internal-packages/configs
       '@pgsql/types':
@@ -398,7 +398,7 @@ importers:
       '@biomejs/biome':
         specifier: 2.2.6
         version: 2.2.6
-      '@liam-hq/configs':
+      '@dlh/erd-viewer-configs':
         specifier: workspace:*
         version: link:../../internal-packages/configs
       '@storybook/nextjs':

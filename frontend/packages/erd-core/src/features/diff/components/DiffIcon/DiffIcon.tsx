@@ -1,5 +1,5 @@
-import type { ChangeStatus } from '@liam-hq/schema'
-import { Dot, Minus, Plus } from '@liam-hq/ui'
+import type { ChangeStatus } from '@dlh/erd-viewer-schema'
+import { Dot, Minus, Plus } from '@dlh/erd-viewer-ui'
 import clsx from 'clsx'
 import type { FC } from 'react'
 import { match } from 'ts-pattern'

@@ -47,7 +47,7 @@
     {
       "label": "Allow Storybook to use zod v3",
       "dependencies": ["zod"],
-      "packages": ["@liam-hq/storybook"],
+      "packages": ["@dlh/erd-viewer-storybook"],
       "isIgnored": true
     }
   ]

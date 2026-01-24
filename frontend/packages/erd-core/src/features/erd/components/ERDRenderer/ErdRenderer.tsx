@@ -7,7 +7,7 @@ import {
   SidebarProvider,
   SidebarTrigger,
   ToastProvider,
-} from '@liam-hq/ui'
+} from '@dlh/erd-viewer-ui'
 import { ReactFlowProvider } from '@xyflow/react'
 import {
   type ComponentProps,

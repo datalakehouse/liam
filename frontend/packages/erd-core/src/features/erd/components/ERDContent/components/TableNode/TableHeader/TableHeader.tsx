@@ -1,4 +1,4 @@
-import { Table2 } from '@liam-hq/ui'
+import { Table2 } from '@dlh/erd-viewer-ui'
 import { Handle, Position } from '@xyflow/react'
 import clsx from 'clsx'
 import { type FC, type MouseEvent, useMemo } from 'react'

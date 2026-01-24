@@ -1,5 +1,5 @@
-import { Copy, SidebarMenuButton, SidebarMenuItem } from '@liam-hq/ui'
-import { useCopy } from '@liam-hq/ui/hooks'
+import { Copy, SidebarMenuButton, SidebarMenuItem } from '@dlh/erd-viewer-ui'
+import { useCopy } from '@dlh/erd-viewer-ui/hooks'
 import { type FC, useCallback } from 'react'
 import { useVersionOrThrow } from '../../../../../../providers'
 import { clickLogEvent } from '../../../../../gtm/utils'

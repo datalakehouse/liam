@@ -137,7 +137,7 @@ You can manage and inspect state at different levels of nested subgraphs, includ
 // instead of the built-in MemorySaver for persistent storage.
 // The checkpointer is typically created through the SupabaseSchemaRepository:
 
-import { createSupabaseRepositories } from "@liam-hq/agent/src/repositories/factory";
+import { createSupabaseRepositories } from "@dlh/erd-viewer-agent/src/repositories/factory";
 import { createClient } from "@supabase/supabase-js";
 
 // Create Supabase client

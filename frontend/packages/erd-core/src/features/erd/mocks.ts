@@ -5,7 +5,7 @@ import {
   aSchema,
   aTable,
   aUniqueConstraint,
-} from '@liam-hq/schema'
+} from '@dlh/erd-viewer-schema'
 import type { SchemaProviderValue } from '../../stores'
 
 const usersTable = aTable({

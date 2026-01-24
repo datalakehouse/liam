@@ -6,12 +6,12 @@ description: Convert JSON benchmark datasets back to schema files
 
 ## Task
 
-Convert a JSON schema dataset to a schema file in the specified format using @liam-hq/schema deparser functionality.
+Convert a JSON schema dataset to a schema file in the specified format using @dlh/erd-viewer-schema deparser functionality.
 
 ### Process
 
 1. Read the JSON dataset from the specified input path
-2. Use @liam-hq/schema's `postgresqlSchemaDeparser` function to convert JSON to SQL DDL
+2. Use @dlh/erd-viewer-schema's `postgresqlSchemaDeparser` function to convert JSON to SQL DDL
 3. Save the generated schema file to the specified output path
 4. Verify the generated schema is valid and properly formatted
 

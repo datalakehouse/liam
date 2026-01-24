@@ -1,4 +1,4 @@
-# @liam-hq/ui
+# @dlh/erd-viewer-ui
 
 ## 0.0.24
 

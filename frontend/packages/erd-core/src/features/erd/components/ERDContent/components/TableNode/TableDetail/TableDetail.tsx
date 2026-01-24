@@ -1,4 +1,5 @@
-import type { Table } from '@liam-hq/schema'
+import type { Table } from '@dlh/erd-viewer-schema'
+import { useStore } from '@xyflow/react'
 import { type FC, useCallback, useEffect, useRef } from 'react'
 import { useVersionOrThrow } from '../../../../../../../providers'
 import {
@@ -18,6 +19,8 @@ import { Indexes } from './Indexes'
 import { RelatedTables } from './RelatedTables'
 import styles from './TableDetail.module.css'
 
+const MIN_ZOOM_FOR_COLUMN_FOCUS = 1.5
+
 type Props = {
   table: Table
 }
@@ -34,9 +37,28 @@ export const TableDetail: FC<Props> = ({ table }) => {
     showMode: 'TABLE_NAME',
   })
 
-  const { getNodes, getEdges, setNodes, setEdges, fitView } =
+  const { getNodes, getEdges, setNodes, setEdges, fitView, setCenter } =
     useCustomReactflow()
   const { version } = useVersionOrThrow()
+  const zoomLevel = useStore((store) => store.transform[2])
+
+  const handleColumnClick = useCallback(
+    (_columnName: string) => {
+      const mainPaneNodes = getNodes()
+      const tableNode = mainPaneNodes.find((node) => node.id === table.name)
+
+      if (tableNode) {
+        const targetZoom = Math.max(zoomLevel, MIN_ZOOM_FOR_COLUMN_FOCUS)
+        const nodeX =
+          tableNode.position.x + (tableNode.measured?.width ?? 0) / 2
+        const nodeY =
+          tableNode.position.y + (tableNode.measured?.height ?? 0) / 2
+
+        setCenter(nodeX, nodeY, { zoom: targetZoom, duration: 300 })
+      }
+    },
+    [getNodes, table.name, zoomLevel, setCenter],
+  )
 
   const handleOpenMainPane = useCallback(async () => {
     const visibleNodeIds: string[] = nodes.map((node) => node.id)
@@ -96,7 +118,7 @@ export const TableDetail: FC<Props> = ({ table }) => {
       <Head table={table} />
       <div className={styles.body}>
         {table.comment && <Comment table={table} />}
-        <Columns table={table} />
+        <Columns table={table} onColumnClick={handleColumnClick} />
         <Indexes tableId={table.name} indexes={table.indexes} />
         <Constraints table={table} />
         <div className={styles.relatedTables}>

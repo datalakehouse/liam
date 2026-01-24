@@ -1,7 +1,7 @@
 # NOTE: This workflow is configured as a Trusted Publisher on npmjs.com
 # The workflow filename "release.yml" is registered in the Trusted Publisher settings.
 # If you rename this file, you must also update the Trusted Publisher configuration on npmjs.com
-# ex. https://www.npmjs.com/package/@liam-hq/cli/access
+# ex. https://www.npmjs.com/package/@dlh/erd-viewer-cli/access
 
 name: release
 on:

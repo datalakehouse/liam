@@ -1,4 +1,4 @@
-import { ChevronDown, Minus, Plus } from '@liam-hq/ui'
+import { ChevronDown, Minus, Plus } from '@dlh/erd-viewer-ui'
 import { useStore } from '@xyflow/react'
 import { type FC, useCallback } from 'react'
 import { useVersionOrThrow } from '../../../../../../providers'

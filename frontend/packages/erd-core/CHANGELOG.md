@@ -1,4 +1,4 @@
-# @liam-hq/erd-core
+# @dlh/erd-viewer-core
 
 ## 0.6.18
 
@@ -278,7 +278,7 @@ Note: UI representation is still under development, but link icon display has be
 ### Patch Changes
 
 - [#792](https://github.com/liam-hq/liam/pull/792) - ♻️ Added a tooltip for truncated table names to improve usability. / Thanks [@prakha](https://github.com/prakha)!
-- [#759](https://github.com/liam-hq/liam/pull/759) - ♻️ Reorganize erd-core Structure: Parallelize ERDContent & Consolidate Shared Utilities in features/erd-core / Thanks [@junkisai](https://github.com/junkisai)!
+- [#759](https://github.com/liam-hq/liam/pull/759) - ♻️ Reorganize erd-viewer-core Structure: Parallelize ERDContent & Consolidate Shared Utilities in features/erd-viewer-core / Thanks [@junkisai](https://github.com/junkisai)!
 - [#798](https://github.com/liam-hq/liam/pull/798) - 🐛 integrate user editing state into related tables component / Thanks [@junkisai](https://github.com/junkisai)!
 - [#797](https://github.com/liam-hq/liam/pull/797) - 🐛 When nodes without relationships are present, display only that node in RelatedTables. / Thanks [@junkisai](https://github.com/junkisai)!
 
@@ -339,7 +339,7 @@ Note: UI representation is still under development, but link icon display has be
 - ba092dc: ➕ Bump _path-to-regexp_ from 0.1.10 to 0.1.12 along with a few other packages
 - Updated dependencies [c69f975]
 - Updated dependencies [8a19c1e]
-  - @liam-hq/ui@0.0.11
+  - @dlh/erd-viewer-ui@0.0.11
 
 ## 0.0.23
 
@@ -368,7 +368,7 @@ Note: UI representation is still under development, but link icon display has be
 - Updated dependencies [d7bbb7f]
 - Updated dependencies [f3a8940]
 - Updated dependencies [f3a8940]
-  - @liam-hq/ui@0.0.10
+  - @dlh/erd-viewer-ui@0.0.10
 
 ## 0.0.21
 
@@ -377,7 +377,7 @@ Note: UI representation is still under development, but link icon display has be
 - 18db4ca: 💄Fixed icon size
 - 9cba809: 💄 Add icons to the table detail component and update the header style.
 - Updated dependencies [9cba809]
-  - @liam-hq/ui@0.0.9
+  - @dlh/erd-viewer-ui@0.0.9
 
 ## 0.0.20
 
@@ -415,7 +415,7 @@ Note: UI representation is still under development, but link icon display has be
 - d0858af: 🚸 delete unnecessary margin on mobile
 - 40dffc8: 💄 Move react flow attribution from bottom-right to bottom-left
 - Updated dependencies [46cd9e6]
-  - @liam-hq/ui@0.0.8
+  - @dlh/erd-viewer-ui@0.0.8
 
 ## 0.0.15
 
@@ -452,7 +452,7 @@ Note: UI representation is still under development, but link icon display has be
 - 2235c2c: ♻️: Refactor ReleaseVersion for ERD Web
 - Updated dependencies [7a97784]
 - Updated dependencies [ef56f37]
-  - @liam-hq/ui@0.0.7
+  - @dlh/erd-viewer-ui@0.0.7
 
 ## 0.0.11
 
@@ -460,7 +460,7 @@ Note: UI representation is still under development, but link icon display has be
 
 - 4e114d0: :lipstick: Eliminate overlap between rail and scrollbar
 - Updated dependencies [4e114d0]
-  - @liam-hq/ui@0.0.6
+  - @dlh/erd-viewer-ui@0.0.6
 
 ## 0.0.10
 
@@ -483,7 +483,7 @@ Note: UI representation is still under development, but link icon display has be
 - 1eb5dc1: :recycle: Update css module for edge marker
 - Updated dependencies [28a9eb2]
 - Updated dependencies [1c20fd1]
-  - @liam-hq/ui@0.0.5
+  - @dlh/erd-viewer-ui@0.0.5
 
 ## 0.0.8
 
@@ -528,7 +528,7 @@ Note: UI representation is still under development, but link icon display has be
 - Updated dependencies [18e5e8e]
 - Updated dependencies [0870088]
 - Updated dependencies [c0934d3]
-  - @liam-hq/ui@0.0.4
+  - @dlh/erd-viewer-ui@0.0.4
 
 ## 0.0.6
 
@@ -546,7 +546,7 @@ Note: UI representation is still under development, but link icon display has be
 - 296fdaa: Restored columnType visibility.
 - b4b76d6: Minor refactoring of ERDContent
 - Updated dependencies [3ebbac2]
-  - @liam-hq/ui@0.0.3
+  - @dlh/erd-viewer-ui@0.0.3
 
 ## 0.0.5
 
@@ -571,7 +571,7 @@ Note: UI representation is still under development, but link icon display has be
 - d255ff3: fix: Removed the highlight on Edge hover to prevent performance degradation
 - Updated dependencies [9ed0bdd]
 - Updated dependencies [7eccf51]
-  - @liam-hq/ui@0.0.2
+  - @dlh/erd-viewer-ui@0.0.2
 
 ## 0.0.4
 
@@ -581,7 +581,7 @@ Note: UI representation is still under development, but link icon display has be
 - 8ed7b59: Enabled toggling the visibility of Table Nodes from the Left Pane.
 - b1521ed: Add url query params for quick access
 - Updated dependencies [8ed7b59]
-  - @liam-hq/ui@0.0.1
+  - @dlh/erd-viewer-ui@0.0.1
 
 ## 0.0.3
 

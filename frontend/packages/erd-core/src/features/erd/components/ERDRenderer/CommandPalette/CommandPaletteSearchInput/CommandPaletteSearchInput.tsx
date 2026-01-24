@@ -1,4 +1,4 @@
-import { Search } from '@liam-hq/ui'
+import { Search } from '@dlh/erd-viewer-ui'
 import { Command } from 'cmdk'
 import {
   type ComponentProps,

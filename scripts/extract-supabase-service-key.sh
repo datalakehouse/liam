@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Execute the supabase status command with env output format and capture its output
-STATUS_OUTPUT=$(pnpm --filter @liam-hq/db exec supabase status -o env)
+STATUS_OUTPUT=$(pnpm --filter @dlh/erd-viewer-db exec supabase status -o env)
 
 # Extract the service role key from the output
 # Using grep to match the SERVICE_ROLE_KEY line

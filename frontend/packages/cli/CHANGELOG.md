@@ -1,4 +1,4 @@
-# @liam-hq/cli
+# @dlh/erd-viewer-cli
 
 ## 0.7.24
 
@@ -171,10 +171,10 @@
 
 ### Patch Changes
 
-- [#2897](https://github.com/liam-hq/liam/pull/2897) - - 💥 Rename package from @liam-hq/db-structure to @liam-hq/schema / Thanks [@devin-ai-integration](https://github.com/apps/devin-ai-integration)!
+- [#2897](https://github.com/liam-hq/liam/pull/2897) - - 💥 Rename package from @dlh/erd-viewer-db-structure to @dlh/erd-viewer-schema / Thanks [@devin-ai-integration](https://github.com/apps/devin-ai-integration)!
   - Package name changed for better clarity and consistency
   - Directory structure updated from `frontend/packages/db-structure/` to `frontend/packages/schema/`
-  - All import statements updated from `@liam-hq/db-structure` to `@liam-hq/schema`
+  - All import statements updated from `@dlh/erd-viewer-db-structure` to `@dlh/erd-viewer-schema`
 
 ## 0.7.0
 
@@ -359,7 +359,7 @@ These changes ensure users always see the latest ERD visualization after regener
 
 ### Patch Changes
 
-- [#957](https://github.com/liam-hq/liam/pull/957) - 🐛 Enhance tests for long SQL statements and fix errorOffset handling. ref. https://github.com/liam-hq/liam/issues/874 / Thanks [@hoshinotsuyoshi](https://github.com/hoshinotsuyoshi)!
+- [#957](https://github.com/liam-hq/liam/pull/957) - 🐛 Enhance tests for long SQL statements and fix errorOffset handling. ref. <https://github.com/liam-hq/liam/issues/874> / Thanks [@hoshinotsuyoshi](https://github.com/hoshinotsuyoshi)!
 
 ## 0.5.0
 
@@ -391,7 +391,7 @@ These changes ensure users always see the latest ERD visualization after regener
 ### Patch Changes
 
 - [#792](https://github.com/liam-hq/liam/pull/792) - ♻️ Added a tooltip for truncated table names to improve usability. / Thanks [@prakha](https://github.com/prakha)!
-- [#759](https://github.com/liam-hq/liam/pull/759) - ♻️ Reorganize erd-core Structure: Parallelize ERDContent & Consolidate Shared Utilities in features/erd-core / Thanks [@junkisai](https://github.com/junkisai)!
+- [#759](https://github.com/liam-hq/liam/pull/759) - ♻️ Reorganize erd-viewer-core Structure: Parallelize ERDContent & Consolidate Shared Utilities in features/erd-viewer-core / Thanks [@junkisai](https://github.com/junkisai)!
 - [#798](https://github.com/liam-hq/liam/pull/798) - 🐛 integrate user editing state into related tables component / Thanks [@junkisai](https://github.com/junkisai)!
 - [#797](https://github.com/liam-hq/liam/pull/797) - 🐛 When nodes without relationships are present, display only that node in RelatedTables. / Thanks [@junkisai](https://github.com/junkisai)!
 
@@ -410,7 +410,7 @@ Increases the likelihood of processing larger `.sql` files without encountering 
 
 ### Patch Changes
 
-- [#754](https://github.com/liam-hq/liam/pull/754) - 🐛 Fix file operations to support Windows compatibility. ref. https://github.com/liam-hq/liam/issues/751 / Thanks [@hoshinotsuyoshi](https://github.com/hoshinotsuyoshi)!
+- [#754](https://github.com/liam-hq/liam/pull/754) - 🐛 Fix file operations to support Windows compatibility. ref. <https://github.com/liam-hq/liam/issues/751> / Thanks [@hoshinotsuyoshi](https://github.com/hoshinotsuyoshi)!
 
 ## 0.4.1
 

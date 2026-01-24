@@ -52,7 +52,7 @@ export function setEnvPlugin(): Plugin {
     }
   }
 
-  const versionPrefix = '@liam-hq/cli@'
+  const versionPrefix = '@dlh/erd-viewer-cli@'
 
   const isReleasedGitHash = (gitHash: string, packageJsonVersion: string) => {
     const latestTagName = `${versionPrefix}${packageJsonVersion}`
