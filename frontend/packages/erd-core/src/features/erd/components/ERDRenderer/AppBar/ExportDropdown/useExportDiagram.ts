@@ -11,8 +11,8 @@ export type WatermarkPosition =
   | 'bottom-right'
 
 type ExportOptions = {
-  watermarkLogo?: string
-  watermarkPosition?: WatermarkPosition
+  watermarkLogo?: string | undefined
+  watermarkPosition?: WatermarkPosition | undefined
 }
 
 const addWatermarkToCanvas = (
