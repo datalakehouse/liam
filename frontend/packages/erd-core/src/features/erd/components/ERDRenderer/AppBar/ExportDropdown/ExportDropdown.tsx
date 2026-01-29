@@ -111,47 +111,53 @@ export const ExportDropdown: FC = () => {
   }
 
   const handleExportPng = async () => {
-    try {
-      await exportToPng({
-        watermarkLogo: exportConfig.printExportLogo,
-        watermarkPosition: exportConfig.printExportLogoPosition,
-      })
-      toast({
-        title: 'PNG exported!',
-        description: 'Diagram has been exported as PNG',
-        status: 'success',
-      })
-    } catch (error) {
-      console.error('Failed to export PNG:', error)
-      toast({
-        title: 'Export failed',
-        description:
-          error instanceof Error ? error.message : 'Failed to export PNG',
-        status: 'error',
-      })
-    }
+    const result = await exportToPng({
+      watermarkLogo: exportConfig.printExportLogo,
+      watermarkPosition: exportConfig.printExportLogoPosition,
+    })
+
+    result.match(
+      () => {
+        toast({
+          title: 'PNG exported!',
+          description: 'Diagram has been exported as PNG',
+          status: 'success',
+        })
+      },
+      (error: Error) => {
+        console.error('Failed to export PNG:', error)
+        toast({
+          title: 'Export failed',
+          description: error.message,
+          status: 'error',
+        })
+      },
+    )
   }
 
   const handleExportPdf = async () => {
-    try {
-      await exportToPdf({
-        watermarkLogo: exportConfig.printExportLogo,
-        watermarkPosition: exportConfig.printExportLogoPosition,
-      })
-      toast({
-        title: 'PDF exported!',
-        description: 'Diagram has been exported as PDF',
-        status: 'success',
-      })
-    } catch (error) {
-      console.error('Failed to export PDF:', error)
-      toast({
-        title: 'Export failed',
-        description:
-          error instanceof Error ? error.message : 'Failed to export PDF',
-        status: 'error',
-      })
-    }
+    const result = await exportToPdf({
+      watermarkLogo: exportConfig.printExportLogo,
+      watermarkPosition: exportConfig.printExportLogoPosition,
+    })
+
+    result.match(
+      () => {
+        toast({
+          title: 'PDF exported!',
+          description: 'Diagram has been exported as PDF',
+          status: 'success',
+        })
+      },
+      (error: Error) => {
+        console.error('Failed to export PDF:', error)
+        toast({
+          title: 'Export failed',
+          description: error.message,
+          status: 'error',
+        })
+      },
+    )
   }
 
   return (
