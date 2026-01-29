@@ -22,25 +22,27 @@ type Props = {
   config?: AppBarConfig
 }
 
-export const AppBar: FC<Props> = ({ config }) => {
-  if (config?.show === false) {
-    return null
-  }
+const getAppBarSettings = (config?: AppBarConfig) => ({
+  logoUrl: config?.logo?.url ?? 'https://liambx.com',
+  logoImgUrl: config?.logo?.imgUrl ?? '',
+  logoImgHeight: config?.logo?.imgHeight ?? '',
+  logoText: config?.logo?.text ?? 'Liam ERD',
+  showLogoText: config?.logo?.showText !== false,
+  showSearch: config?.search?.show !== false,
+  showGithub: config?.github?.show !== false,
+  githubUrl: config?.github?.url ?? 'https://github.com/liam-hq/liam',
+  showAnnouncements: config?.announcements?.show !== false,
+  announcementsUrl:
+    config?.announcements?.url ?? 'https://github.com/liam-hq/liam/releases',
+  showHelp: config?.help?.show !== false,
+  helpItems: config?.help?.items,
+  showExport: config?.export?.show !== false,
+  showCopyLink: config?.copyLink?.show !== false,
+  copyLinkValue: config?.copyLink?.value,
+  hasCustomLogo: Boolean(config?.logo?.imgUrl),
+})
 
-  const logoUrl = config?.logo?.url ?? 'https://liambx.com'
-  const logoImgUrl = config?.logo?.imgUrl ?? ''
-  const logoImgHeight = config?.logo?.imgHeight ?? ''
-  const logoText = config?.logo?.text ?? 'Liam ERD'
-  const showLogoText = config?.logo?.showText !== false
-  const showSearch = config?.search?.show !== false
-  const showGithub = config?.github?.show !== false
-  const githubUrl = config?.github?.url ?? 'https://github.com/liam-hq/liam'
-  const showAnnouncements = config?.announcements?.show !== false
-  const announcementsUrl =
-    config?.announcements?.url ?? 'https://github.com/liam-hq/liam/releases'
-  const showHelp = config?.help?.show !== false
-  const helpItems = config?.help?.items
-  const showExport = config?.export?.show !== false
+export const AppBar: FC<Props> = ({ config }) => {
   const exportConfig = useMemo(
     () => ({
       printExportLogo: config?.export?.printExportLogo,
@@ -48,8 +50,12 @@ export const AppBar: FC<Props> = ({ config }) => {
     }),
     [config?.export?.printExportLogo, config?.export?.printExportLogoPosition],
   )
-  const showCopyLink = config?.copyLink?.show !== false
-  const copyLinkValue = config?.copyLink?.value
+
+  const settings = useMemo(() => getAppBarSettings(config), [config])
+
+  if (config?.show === false) {
+    return null
+  }
 
   return (
     <header className={styles.wrapper}>
@@ -61,13 +67,17 @@ export const AppBar: FC<Props> = ({ config }) => {
           <TooltipRoot>
             <TooltipTrigger asChild>
               <a
-                href={logoUrl}
+                href={settings.logoUrl}
                 target="_blank"
                 rel="noreferrer"
                 className={styles.iconWrapper}
               >
-                {config?.logo?.imgUrl ? (
-                  <img src={logoImgUrl} alt="logo" height={logoImgHeight} />
+                {settings.hasCustomLogo ? (
+                  <img
+                    src={settings.logoImgUrl}
+                    alt="logo"
+                    height={settings.logoImgHeight}
+                  />
                 ) : (
                   <LiamLogoMark className={styles.logo} />
                 )}
@@ -80,25 +90,33 @@ export const AppBar: FC<Props> = ({ config }) => {
         </TooltipProvider>
       </div>
 
-      {showLogoText && <h1 className={styles.title}>{logoText}</h1>}
+      {settings.showLogoText && (
+        <h1 className={styles.title}>{settings.logoText}</h1>
+      )}
 
       <div className={styles.rightSide}>
         <div className={styles.iconButtonGroup}>
-          {showSearch && <CommandPaletteTriggerButton />}
-          {showGithub && <GithubButton url={githubUrl} />}
-          {showAnnouncements && <ReleaseNoteButton url={announcementsUrl} />}
-          {showHelp && (
-            <HelpButton {...(helpItems ? { items: helpItems } : {})} />
+          {settings.showSearch && <CommandPaletteTriggerButton />}
+          {settings.showGithub && <GithubButton url={settings.githubUrl} />}
+          {settings.showAnnouncements && (
+            <ReleaseNoteButton url={settings.announcementsUrl} />
+          )}
+          {settings.showHelp && (
+            <HelpButton
+              {...(settings.helpItems ? { items: settings.helpItems } : {})}
+            />
           )}
         </div>
-        {showExport && (
+        {settings.showExport && (
           <ExportConfigProvider config={exportConfig}>
             <ExportDropdown />
           </ExportConfigProvider>
         )}
-        {showCopyLink && (
+        {settings.showCopyLink && (
           <CopyLinkButton
-            {...(copyLinkValue ? { value: copyLinkValue } : {})}
+            {...(settings.copyLinkValue
+              ? { value: settings.copyLinkValue }
+              : {})}
           />
         )}
       </div>

@@ -1,7 +1,7 @@
 import { createContext, type FC, type ReactNode, useContext } from 'react'
 import type { WatermarkPosition } from './useExportDiagram'
 
-export type ExportConfig = {
+type ExportConfig = {
   printExportLogo?: string | undefined
   printExportLogoPosition?: WatermarkPosition | undefined
 }

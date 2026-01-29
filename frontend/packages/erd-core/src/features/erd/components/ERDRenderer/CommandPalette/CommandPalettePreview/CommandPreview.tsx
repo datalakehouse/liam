@@ -5,10 +5,7 @@ type Props = {
   commandName: string
 }
 
-
 // TODO: Work on this for DLH ERD VIEWER
-
-
 
 // TODO: set gif or image for "Show All Table" and "Hide All Table" commands
 const COMMAND_VIDEO_SOURCE: Record<string, string> = {
