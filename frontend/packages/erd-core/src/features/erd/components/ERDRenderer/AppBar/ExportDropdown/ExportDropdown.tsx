@@ -6,20 +6,26 @@ import {
   Button,
   ChevronDown,
   Copy,
+  Download,
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuPortal,
   DropdownMenuRoot,
+  DropdownMenuSeparator,
   DropdownMenuTrigger,
   useToast,
 } from '@dlh/erd-viewer-ui'
 import type { FC } from 'react'
 import { useSchemaOrThrow } from '../../../../../../stores'
 import { fromPromise } from '../../../../../../utils/neverthrow'
+import { useExportConfig } from './ExportConfigContext'
+import { useExportDiagram } from './useExportDiagram'
 
 export const ExportDropdown: FC = () => {
   const toast = useToast()
   const schema = useSchemaOrThrow()
+  const { exportToPng, exportToPdf } = useExportDiagram()
+  const exportConfig = useExportConfig()
 
   const handleCopyPostgreSQL = async () => {
     // Feature detection for clipboard API
@@ -104,6 +110,50 @@ export const ExportDropdown: FC = () => {
     )
   }
 
+  const handleExportPng = async () => {
+    try {
+      await exportToPng({
+        watermarkLogo: exportConfig.printExportLogo,
+        watermarkPosition: exportConfig.printExportLogoPosition,
+      })
+      toast({
+        title: 'PNG exported!',
+        description: 'Diagram has been exported as PNG',
+        status: 'success',
+      })
+    } catch (error) {
+      console.error('Failed to export PNG:', error)
+      toast({
+        title: 'Export failed',
+        description:
+          error instanceof Error ? error.message : 'Failed to export PNG',
+        status: 'error',
+      })
+    }
+  }
+
+  const handleExportPdf = async () => {
+    try {
+      await exportToPdf({
+        watermarkLogo: exportConfig.printExportLogo,
+        watermarkPosition: exportConfig.printExportLogoPosition,
+      })
+      toast({
+        title: 'PDF exported!',
+        description: 'Diagram has been exported as PDF',
+        status: 'success',
+      })
+    } catch (error) {
+      console.error('Failed to export PDF:', error)
+      toast({
+        title: 'Export failed',
+        description:
+          error instanceof Error ? error.message : 'Failed to export PDF',
+        status: 'error',
+      })
+    }
+  }
+
   return (
     <DropdownMenuRoot>
       <DropdownMenuTrigger asChild>
@@ -117,6 +167,19 @@ export const ExportDropdown: FC = () => {
       </DropdownMenuTrigger>
       <DropdownMenuPortal>
         <DropdownMenuContent align="end" sideOffset={8}>
+          <DropdownMenuItem
+            leftIcon={<Download size={16} />}
+            onSelect={handleExportPng}
+          >
+            Download PNG
+          </DropdownMenuItem>
+          <DropdownMenuItem
+            leftIcon={<Download size={16} />}
+            onSelect={handleExportPdf}
+          >
+            Download PDF
+          </DropdownMenuItem>
+          <DropdownMenuSeparator />
           <DropdownMenuItem
             leftIcon={<Copy size={16} />}
             onSelect={handleCopyPostgreSQL}

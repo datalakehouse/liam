@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react'
+import type { WatermarkPosition } from './ExportDropdown'
 
 export type HelpMenuItem = {
   label: string
@@ -32,6 +33,8 @@ export type AppBarConfig = {
   }
   export?: {
     show?: boolean
+    printExportLogo?: string
+    printExportLogoPosition?: WatermarkPosition
   }
   copyLink?: {
     show?: boolean

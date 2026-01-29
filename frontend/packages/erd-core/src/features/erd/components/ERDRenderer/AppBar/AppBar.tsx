@@ -7,10 +7,11 @@ import {
   TooltipTrigger,
 } from '@dlh/erd-viewer-ui'
 import type { FC } from 'react'
+import { useMemo } from 'react'
 import { CommandPaletteTriggerButton } from '../CommandPalette'
 import styles from './AppBar.module.css'
 import { CopyLinkButton } from './CopyLinkButton'
-import { ExportDropdown } from './ExportDropdown'
+import { ExportConfigProvider, ExportDropdown } from './ExportDropdown'
 import { GithubButton } from './GithubButton'
 import { HelpButton } from './HelpButton'
 import { MenuButton } from './MenuButton'
@@ -40,6 +41,13 @@ export const AppBar: FC<Props> = ({ config }) => {
   const showHelp = config?.help?.show !== false
   const helpItems = config?.help?.items
   const showExport = config?.export?.show !== false
+  const exportConfig = useMemo(
+    () => ({
+      printExportLogo: config?.export?.printExportLogo,
+      printExportLogoPosition: config?.export?.printExportLogoPosition,
+    }),
+    [config?.export?.printExportLogo, config?.export?.printExportLogoPosition],
+  )
   const showCopyLink = config?.copyLink?.show !== false
   const copyLinkValue = config?.copyLink?.value
 
@@ -83,7 +91,11 @@ export const AppBar: FC<Props> = ({ config }) => {
             <HelpButton {...(helpItems ? { items: helpItems } : {})} />
           )}
         </div>
-        {showExport && <ExportDropdown />}
+        {showExport && (
+          <ExportConfigProvider config={exportConfig}>
+            <ExportDropdown />
+          </ExportConfigProvider>
+        )}
         {showCopyLink && (
           <CopyLinkButton
             {...(copyLinkValue ? { value: copyLinkValue } : {})}

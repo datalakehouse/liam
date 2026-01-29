@@ -9,6 +9,7 @@ import {
   ToastProvider,
 } from '@dlh/erd-viewer-ui'
 import { ReactFlowProvider } from '@xyflow/react'
+import clsx from 'clsx'
 import {
   type ComponentProps,
   createRef,
@@ -40,6 +41,8 @@ import { RelationshipEdgeParticleMarker } from './RelationshipEdgeParticleMarker
 import { TableDetailDrawer, TableDetailDrawerRoot } from './TableDetailDrawer'
 import { Toolbar } from './Toolbar'
 
+export type ToolbarAlignment = 'left' | 'center' | 'right'
+
 type Props = {
   defaultSidebarOpen?: boolean | undefined
   errorObjects?: ComponentProps<typeof ErrorDisplay>['errors']
@@ -48,6 +51,7 @@ type Props = {
   appBarConfig?: AppBarConfig
   customToolbarActions?: ReactNode
   showMinimap?: boolean
+  toolbarAlignment?: ToolbarAlignment
 }
 
 const SIDEBAR_COOKIE_NAME = 'sidebar:state'
@@ -62,6 +66,7 @@ export const ERDRenderer: FC<Props> = ({
   appBarConfig,
   customToolbarActions,
   showMinimap = false,
+  toolbarAlignment = 'center',
 }) => {
   const [open, setOpen] = useState(defaultSidebarOpen)
   const [isResizing, setIsResizing] = useState(false)
@@ -185,7 +190,13 @@ export const ERDRenderer: FC<Props> = ({
                     )}
                   </TableDetailDrawerRoot>
                   {errorObjects.length === 0 && (
-                    <div className={styles.toolbarWrapper}>
+                    <div
+                      className={clsx(
+                        styles.toolbarWrapper,
+                        toolbarAlignment === 'left' && styles.toolbarLeft,
+                        toolbarAlignment === 'right' && styles.toolbarRight,
+                      )}
+                    >
                       <Toolbar customActions={customToolbarActions} />
                     </div>
                   )}
